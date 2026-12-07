@@ -5,10 +5,10 @@
   "lon": -10.2219,
   "source": "Open-Meteo Historical Weather API (placeholder \u2014 gridded model/reanalysis data; real pyranometer records not freely accessible without registration for this station)",
   "source_type": "open_meteo",
-  "generated_at": "2026-11-16T12:20:27+00:00",
-  "updated": "2026-11-16",
+  "generated_at": "2026-12-07T14:31:36+00:00",
+  "updated": "2026-12-07",
   "start_date": "1940-01-01",
-  "end_date": "2026-11-15",
+  "end_date": "2026-12-06",
   "temperature_station": {
     "id": "EI000003953",
     "name": "VALENTIA OBSERVATORY",
@@ -206833,42 +206833,42 @@
     {
       "date": "2025-01-01",
       "shortwave_mj_m2": 2.79,
-      "tmax_c": 8.3,
+      "tmax_c": 8.2,
       "tmin_c": 6.1,
-      "tavg_c": 7.2
+      "tavg_c": 7.1
     },
     {
       "date": "2025-01-02",
       "shortwave_mj_m2": 4.06,
       "tmax_c": 6.4,
-      "tmin_c": 1.3,
-      "tavg_c": 3.9
+      "tmin_c": 1.2,
+      "tavg_c": 3.8
     },
     {
       "date": "2025-01-03",
       "shortwave_mj_m2": 3.58,
       "tmax_c": 3.5,
-      "tmin_c": -2.1,
-      "tavg_c": 0.7
+      "tmin_c": -2.0,
+      "tavg_c": 0.8
     },
     {
       "date": "2025-01-04",
       "shortwave_mj_m2": 0.67,
       "tmax_c": 5.6,
-      "tmin_c": 2.4,
+      "tmin_c": 2.5,
       "tavg_c": 4.0
     },
     {
       "date": "2025-01-05",
       "shortwave_mj_m2": 0.74,
-      "tmax_c": 5.8,
+      "tmax_c": 5.7,
       "tmin_c": 1.2,
       "tavg_c": 3.5
     },
     {
       "date": "2025-01-06",
       "shortwave_mj_m2": 3.33,
-      "tmax_c": 6.4,
+      "tmax_c": 6.5,
       "tmin_c": 1.9,
       "tavg_c": 4.2
     },
@@ -206876,14 +206876,14 @@
       "date": "2025-01-07",
       "shortwave_mj_m2": 3.65,
       "tmax_c": 6.6,
-      "tmin_c": -0.3,
-      "tavg_c": 3.1
+      "tmin_c": -0.2,
+      "tavg_c": 3.2
     },
     {
       "date": "2025-01-08",
       "shortwave_mj_m2": 2.51,
-      "tmax_c": 4.3,
-      "tmin_c": -0.1,
+      "tmax_c": 4.2,
+      "tmin_c": 0.0,
       "tavg_c": 2.1
     },
     {
@@ -206896,43 +206896,43 @@
     {
       "date": "2025-01-10",
       "shortwave_mj_m2": 2.03,
-      "tmax_c": 9.9,
+      "tmax_c": 10.0,
       "tmin_c": 3.5,
-      "tavg_c": 6.7
+      "tavg_c": 6.8
     },
     {
       "date": "2025-01-11",
       "shortwave_mj_m2": 3.56,
       "tmax_c": 10.6,
-      "tmin_c": 6.8,
+      "tmin_c": 6.7,
       "tavg_c": 8.7
     },
     {
       "date": "2025-01-12",
       "shortwave_mj_m2": 0.63,
       "tmax_c": 12.1,
-      "tmin_c": 9.3,
-      "tavg_c": 10.7
+      "tmin_c": 9.2,
+      "tavg_c": 10.6
     },
     {
       "date": "2025-01-13",
       "shortwave_mj_m2": 0.8,
       "tmax_c": 12.2,
-      "tmin_c": 11.8,
-      "tavg_c": 12.0
+      "tmin_c": 11.7,
+      "tavg_c": 11.9
     },
     {
       "date": "2025-01-14",
       "shortwave_mj_m2": 1.37,
       "tmax_c": 12.2,
-      "tmin_c": 10.3,
+      "tmin_c": 10.2,
       "tavg_c": 11.2
     },
     {
       "date": "2025-01-15",
       "shortwave_mj_m2": 3.91,
-      "tmax_c": 11.9,
-      "tmin_c": 9.3,
+      "tmax_c": 12.0,
+      "tmin_c": 9.2,
       "tavg_c": 10.6
     },
     {
@@ -206966,9 +206966,9 @@
     {
       "date": "2025-01-20",
       "shortwave_mj_m2": 3.39,
-      "tmax_c": 9.8,
+      "tmax_c": 9.7,
       "tmin_c": 4.1,
-      "tavg_c": 7.0
+      "tavg_c": 6.9
     },
     {
       "date": "2025-01-21",
@@ -206981,7 +206981,7 @@
       "date": "2025-01-22",
       "shortwave_mj_m2": 4.3,
       "tmax_c": 10.2,
-      "tmin_c": 4.3,
+      "tmin_c": 4.2,
       "tavg_c": 7.2
     },
     {
@@ -207022,9 +207022,9 @@
     {
       "date": "2025-01-28",
       "shortwave_mj_m2": 4.67,
-      "tmax_c": 9.9,
-      "tmin_c": 5.4,
-      "tavg_c": 7.7
+      "tmax_c": 10.0,
+      "tmin_c": 5.5,
+      "tavg_c": 7.8
     },
     {
       "date": "2025-01-29",
@@ -207044,8 +207044,8 @@
       "date": "2025-01-31",
       "shortwave_mj_m2": 5.13,
       "tmax_c": 10.5,
-      "tmin_c": 2.9,
-      "tavg_c": 6.7
+      "tmin_c": 3.0,
+      "tavg_c": 6.8
     },
     {
       "date": "2025-02-01",
@@ -207058,15 +207058,15 @@
       "date": "2025-02-02",
       "shortwave_mj_m2": 6.68,
       "tmax_c": 10.6,
-      "tmin_c": 7.3,
+      "tmin_c": 7.2,
       "tavg_c": 8.9
     },
     {
       "date": "2025-02-03",
       "shortwave_mj_m2": 1.54,
-      "tmax_c": 11.8,
-      "tmin_c": 10.8,
-      "tavg_c": 11.3
+      "tmax_c": 11.7,
+      "tmin_c": 10.7,
+      "tavg_c": 11.2
     },
     {
       "date": "2025-02-04",
@@ -207086,41 +207086,41 @@
       "date": "2025-02-06",
       "shortwave_mj_m2": 6.99,
       "tmax_c": 10.5,
-      "tmin_c": 6.3,
-      "tavg_c": 8.4
+      "tmin_c": 6.2,
+      "tavg_c": 8.3
     },
     {
       "date": "2025-02-07",
       "shortwave_mj_m2": 7.68,
-      "tmax_c": 7.4,
-      "tmin_c": 3.3,
+      "tmax_c": 7.5,
+      "tmin_c": 3.2,
       "tavg_c": 5.3
     },
     {
       "date": "2025-02-08",
       "shortwave_mj_m2": 4.49,
       "tmax_c": 7.5,
-      "tmin_c": 1.8,
-      "tavg_c": 4.7
+      "tmin_c": 1.7,
+      "tavg_c": 4.6
     },
     {
       "date": "2025-02-09",
       "shortwave_mj_m2": 5.71,
-      "tmax_c": 7.4,
+      "tmax_c": 7.5,
       "tmin_c": 1.6,
       "tavg_c": 4.5
     },
     {
       "date": "2025-02-10",
       "shortwave_mj_m2": 4.23,
-      "tmax_c": 7.3,
+      "tmax_c": 7.2,
       "tmin_c": 5.7,
       "tavg_c": 6.5
     },
     {
       "date": "2025-02-11",
       "shortwave_mj_m2": 2.98,
-      "tmax_c": 6.9,
+      "tmax_c": 7.0,
       "tmin_c": 5.0,
       "tavg_c": 6.0
     },
@@ -207135,8 +207135,8 @@
       "date": "2025-02-13",
       "shortwave_mj_m2": 1.44,
       "tmax_c": 10.1,
-      "tmin_c": 7.9,
-      "tavg_c": 9.0
+      "tmin_c": 8.0,
+      "tavg_c": 9.1
     },
     {
       "date": "2025-02-14",
@@ -207149,35 +207149,35 @@
       "date": "2025-02-15",
       "shortwave_mj_m2": 3.72,
       "tmax_c": 12.7,
-      "tmin_c": 10.3,
-      "tavg_c": 11.5
+      "tmin_c": 10.2,
+      "tavg_c": 11.4
     },
     {
       "date": "2025-02-16",
       "shortwave_mj_m2": 1.93,
       "tmax_c": 11.1,
-      "tmin_c": 9.9,
-      "tavg_c": 10.5
+      "tmin_c": 10.0,
+      "tavg_c": 10.6
     },
     {
       "date": "2025-02-17",
       "shortwave_mj_m2": 1.44,
       "tmax_c": 12.0,
-      "tmin_c": 9.8,
-      "tavg_c": 10.9
+      "tmin_c": 9.7,
+      "tavg_c": 10.8
     },
     {
       "date": "2025-02-18",
       "shortwave_mj_m2": 6.25,
       "tmax_c": 12.1,
-      "tmin_c": 9.9,
-      "tavg_c": 11.0
+      "tmin_c": 10.0,
+      "tavg_c": 11.1
     },
     {
       "date": "2025-02-19",
       "shortwave_mj_m2": 1.72,
       "tmax_c": 12.6,
-      "tmin_c": 9.3,
+      "tmin_c": 9.2,
       "tavg_c": 10.9
     },
     {
@@ -207197,23 +207197,23 @@
     {
       "date": "2025-02-22",
       "shortwave_mj_m2": 9.87,
-      "tmax_c": 12.4,
+      "tmax_c": 12.5,
       "tmin_c": 8.6,
-      "tavg_c": 10.5
+      "tavg_c": 10.6
     },
     {
       "date": "2025-02-23",
       "shortwave_mj_m2": 6.61,
       "tmax_c": 13.6,
-      "tmin_c": 9.8,
-      "tavg_c": 11.7
+      "tmin_c": 9.7,
+      "tavg_c": 11.6
     },
     {
       "date": "2025-02-24",
       "shortwave_mj_m2": 8.15,
-      "tmax_c": 11.3,
+      "tmax_c": 11.2,
       "tmin_c": 7.7,
-      "tavg_c": 9.5
+      "tavg_c": 9.4
     },
     {
       "date": "2025-02-25",
@@ -207244,8 +207244,8 @@
       "date": "2025-03-01",
       "shortwave_mj_m2": 3.93,
       "tmax_c": 10.1,
-      "tmin_c": 8.3,
-      "tavg_c": 9.2
+      "tmin_c": 8.2,
+      "tavg_c": 9.1
     },
     {
       "date": "2025-03-02",
@@ -207265,8 +207265,8 @@
       "date": "2025-03-04",
       "shortwave_mj_m2": 8.81,
       "tmax_c": 11.0,
-      "tmin_c": 6.8,
-      "tavg_c": 8.9
+      "tmin_c": 6.7,
+      "tavg_c": 8.8
     },
     {
       "date": "2025-03-05",
@@ -207299,29 +207299,29 @@
     {
       "date": "2025-03-09",
       "shortwave_mj_m2": 12.7,
-      "tmax_c": 16.8,
-      "tmin_c": 10.4,
+      "tmax_c": 16.7,
+      "tmin_c": 10.5,
       "tavg_c": 13.6
     },
     {
       "date": "2025-03-10",
       "shortwave_mj_m2": 10.64,
-      "tmax_c": 13.9,
+      "tmax_c": 14.0,
       "tmin_c": 9.2,
       "tavg_c": 11.6
     },
     {
       "date": "2025-03-11",
       "shortwave_mj_m2": 12.52,
-      "tmax_c": 10.8,
+      "tmax_c": 10.7,
       "tmin_c": 5.0,
-      "tavg_c": 7.9
+      "tavg_c": 7.8
     },
     {
       "date": "2025-03-12",
       "shortwave_mj_m2": 10.03,
       "tmax_c": 8.6,
-      "tmin_c": 4.3,
+      "tmin_c": 4.2,
       "tavg_c": 6.4
     },
     {
@@ -207348,21 +207348,21 @@
     {
       "date": "2025-03-16",
       "shortwave_mj_m2": 12.25,
-      "tmax_c": 10.4,
-      "tmin_c": 3.4,
-      "tavg_c": 6.9
+      "tmax_c": 10.5,
+      "tmin_c": 3.5,
+      "tavg_c": 7.0
     },
     {
       "date": "2025-03-17",
       "shortwave_mj_m2": 8.65,
       "tmax_c": 9.5,
-      "tmin_c": 6.3,
-      "tavg_c": 7.9
+      "tmin_c": 6.2,
+      "tavg_c": 7.8
     },
     {
       "date": "2025-03-18",
       "shortwave_mj_m2": 11.21,
-      "tmax_c": 10.4,
+      "tmax_c": 10.5,
       "tmin_c": 6.7,
       "tavg_c": 8.6
     },
@@ -207370,8 +207370,8 @@
       "date": "2025-03-19",
       "shortwave_mj_m2": 15.72,
       "tmax_c": 16.6,
-      "tmin_c": 7.4,
-      "tavg_c": 12.0
+      "tmin_c": 7.5,
+      "tavg_c": 12.1
     },
     {
       "date": "2025-03-20",
@@ -207384,8 +207384,8 @@
       "date": "2025-03-21",
       "shortwave_mj_m2": 11.02,
       "tmax_c": 14.8,
-      "tmin_c": 9.3,
-      "tavg_c": 12.1
+      "tmin_c": 9.2,
+      "tavg_c": 12.0
     },
     {
       "date": "2025-03-22",
@@ -207397,7 +207397,7 @@
     {
       "date": "2025-03-23",
       "shortwave_mj_m2": 15.39,
-      "tmax_c": 10.8,
+      "tmax_c": 10.7,
       "tmin_c": 7.1,
       "tavg_c": 8.9
     },
@@ -207418,8 +207418,8 @@
     {
       "date": "2025-03-26",
       "shortwave_mj_m2": 7.29,
-      "tmax_c": 12.8,
-      "tmin_c": 8.4,
+      "tmax_c": 12.7,
+      "tmin_c": 8.5,
       "tavg_c": 10.6
     },
     {
@@ -207433,14 +207433,14 @@
       "date": "2025-03-28",
       "shortwave_mj_m2": 15.66,
       "tmax_c": 10.5,
-      "tmin_c": 7.8,
-      "tavg_c": 9.2
+      "tmin_c": 7.7,
+      "tavg_c": 9.1
     },
     {
       "date": "2025-03-29",
       "shortwave_mj_m2": 5.48,
-      "tmax_c": 11.9,
-      "tmin_c": 7.8,
+      "tmax_c": 12.0,
+      "tmin_c": 7.7,
       "tavg_c": 9.8
     },
     {
@@ -207454,15 +207454,15 @@
       "date": "2025-03-31",
       "shortwave_mj_m2": 14.01,
       "tmax_c": 16.1,
-      "tmin_c": 10.4,
-      "tavg_c": 13.2
+      "tmin_c": 10.5,
+      "tavg_c": 13.3
     },
     {
       "date": "2025-04-01",
       "shortwave_mj_m2": 18.29,
-      "tmax_c": 15.8,
-      "tmin_c": 10.8,
-      "tavg_c": 13.3
+      "tmax_c": 15.7,
+      "tmin_c": 10.7,
+      "tavg_c": 13.2
     },
     {
       "date": "2025-04-02",
@@ -207475,8 +207475,8 @@
       "date": "2025-04-03",
       "shortwave_mj_m2": 17.98,
       "tmax_c": 18.1,
-      "tmin_c": 7.9,
-      "tavg_c": 13.0
+      "tmin_c": 8.0,
+      "tavg_c": 13.1
     },
     {
       "date": "2025-04-04",
@@ -207502,9 +207502,9 @@
     {
       "date": "2025-04-07",
       "shortwave_mj_m2": 20.29,
-      "tmax_c": 18.4,
+      "tmax_c": 18.5,
       "tmin_c": 8.5,
-      "tavg_c": 13.4
+      "tavg_c": 13.5
     },
     {
       "date": "2025-04-08",
@@ -207516,9 +207516,9 @@
     {
       "date": "2025-04-09",
       "shortwave_mj_m2": 21.14,
-      "tmax_c": 14.4,
+      "tmax_c": 14.5,
       "tmin_c": 4.1,
-      "tavg_c": 9.2
+      "tavg_c": 9.3
     },
     {
       "date": "2025-04-10",
@@ -207530,15 +207530,15 @@
     {
       "date": "2025-04-11",
       "shortwave_mj_m2": 21.47,
-      "tmax_c": 14.3,
+      "tmax_c": 14.2,
       "tmin_c": 3.7,
-      "tavg_c": 9.0
+      "tavg_c": 8.9
     },
     {
       "date": "2025-04-12",
       "shortwave_mj_m2": 11.83,
       "tmax_c": 12.2,
-      "tmin_c": 4.4,
+      "tmin_c": 4.5,
       "tavg_c": 8.3
     },
     {
@@ -207572,7 +207572,7 @@
     {
       "date": "2025-04-17",
       "shortwave_mj_m2": 13.35,
-      "tmax_c": 12.9,
+      "tmax_c": 13.0,
       "tmin_c": 2.4,
       "tavg_c": 7.7
     },
@@ -207600,8 +207600,8 @@
     {
       "date": "2025-04-21",
       "shortwave_mj_m2": 20.94,
-      "tmax_c": 12.8,
-      "tmin_c": 8.4,
+      "tmax_c": 12.7,
+      "tmin_c": 8.5,
       "tavg_c": 10.6
     },
     {
@@ -207615,8 +207615,8 @@
       "date": "2025-04-23",
       "shortwave_mj_m2": 18.45,
       "tmax_c": 12.5,
-      "tmin_c": 9.8,
-      "tavg_c": 11.2
+      "tmin_c": 9.7,
+      "tavg_c": 11.1
     },
     {
       "date": "2025-04-24",
@@ -207628,15 +207628,15 @@
     {
       "date": "2025-04-25",
       "shortwave_mj_m2": 19.36,
-      "tmax_c": 14.3,
+      "tmax_c": 14.2,
       "tmin_c": 10.5,
-      "tavg_c": 12.4
+      "tavg_c": 12.3
     },
     {
       "date": "2025-04-26",
       "shortwave_mj_m2": 16.61,
-      "tmax_c": 13.9,
-      "tmin_c": 7.3,
+      "tmax_c": 14.0,
+      "tmin_c": 7.2,
       "tavg_c": 10.6
     },
     {
@@ -207650,15 +207650,15 @@
       "date": "2025-04-28",
       "shortwave_mj_m2": 19.31,
       "tmax_c": 17.5,
-      "tmin_c": 12.3,
-      "tavg_c": 14.9
+      "tmin_c": 12.2,
+      "tavg_c": 14.8
     },
     {
       "date": "2025-04-29",
       "shortwave_mj_m2": 22.87,
-      "tmax_c": 22.3,
-      "tmin_c": 13.8,
-      "tavg_c": 18.1
+      "tmax_c": 22.2,
+      "tmin_c": 13.7,
+      "tavg_c": 17.9
     },
     {
       "date": "2025-04-30",
@@ -207684,7 +207684,7 @@
     {
       "date": "2025-05-03",
       "shortwave_mj_m2": 23.27,
-      "tmax_c": 15.8,
+      "tmax_c": 15.7,
       "tmin_c": 9.4,
       "tavg_c": 12.6
     },
@@ -207692,50 +207692,50 @@
       "date": "2025-05-04",
       "shortwave_mj_m2": 25.1,
       "tmax_c": 15.2,
-      "tmin_c": 7.8,
-      "tavg_c": 11.5
+      "tmin_c": 7.7,
+      "tavg_c": 11.4
     },
     {
       "date": "2025-05-05",
       "shortwave_mj_m2": 25.45,
-      "tmax_c": 14.3,
+      "tmax_c": 14.2,
       "tmin_c": 6.1,
-      "tavg_c": 10.2
+      "tavg_c": 10.1
     },
     {
       "date": "2025-05-06",
       "shortwave_mj_m2": 24.75,
       "tmax_c": 14.3,
-      "tmin_c": 4.3,
-      "tavg_c": 9.3
+      "tmin_c": 4.2,
+      "tavg_c": 9.2
     },
     {
       "date": "2025-05-07",
       "shortwave_mj_m2": 25.12,
       "tmax_c": 15.7,
-      "tmin_c": 5.8,
-      "tavg_c": 10.8
+      "tmin_c": 5.7,
+      "tavg_c": 10.7
     },
     {
       "date": "2025-05-08",
       "shortwave_mj_m2": 25.65,
-      "tmax_c": 18.4,
+      "tmax_c": 18.5,
       "tmin_c": 8.7,
-      "tavg_c": 13.5
+      "tavg_c": 13.6
     },
     {
       "date": "2025-05-09",
       "shortwave_mj_m2": 22.45,
-      "tmax_c": 15.8,
+      "tmax_c": 15.7,
       "tmin_c": 8.2,
-      "tavg_c": 12.0
+      "tavg_c": 11.9
     },
     {
       "date": "2025-05-10",
       "shortwave_mj_m2": 25.06,
-      "tmax_c": 15.9,
+      "tmax_c": 16.0,
       "tmin_c": 8.6,
-      "tavg_c": 12.2
+      "tavg_c": 12.3
     },
     {
       "date": "2025-05-11",
@@ -207755,7 +207755,7 @@
       "date": "2025-05-13",
       "shortwave_mj_m2": 24.45,
       "tmax_c": 22.0,
-      "tmin_c": 10.8,
+      "tmin_c": 10.7,
       "tavg_c": 16.4
     },
     {
@@ -207768,30 +207768,30 @@
     {
       "date": "2025-05-15",
       "shortwave_mj_m2": 26.61,
-      "tmax_c": 18.9,
+      "tmax_c": 19.0,
       "tmin_c": 8.6,
       "tavg_c": 13.8
     },
     {
       "date": "2025-05-16",
       "shortwave_mj_m2": 27.57,
-      "tmax_c": 17.3,
+      "tmax_c": 17.2,
       "tmin_c": 8.5,
-      "tavg_c": 12.9
+      "tavg_c": 12.8
     },
     {
       "date": "2025-05-17",
       "shortwave_mj_m2": 27.71,
-      "tmax_c": 21.3,
+      "tmax_c": 21.2,
       "tmin_c": 7.6,
       "tavg_c": 14.4
     },
     {
       "date": "2025-05-18",
       "shortwave_mj_m2": 28.11,
-      "tmax_c": 18.8,
-      "tmin_c": 7.9,
-      "tavg_c": 13.4
+      "tmax_c": 18.7,
+      "tmin_c": 8.0,
+      "tavg_c": 13.3
     },
     {
       "date": "2025-05-19",
@@ -207804,15 +207804,15 @@
       "date": "2025-05-20",
       "shortwave_mj_m2": 13.81,
       "tmax_c": 15.5,
-      "tmin_c": 12.3,
-      "tavg_c": 13.9
+      "tmin_c": 12.2,
+      "tavg_c": 13.8
     },
     {
       "date": "2025-05-21",
       "shortwave_mj_m2": 27.37,
       "tmax_c": 18.0,
-      "tmin_c": 7.9,
-      "tavg_c": 12.9
+      "tmin_c": 8.0,
+      "tavg_c": 13.0
     },
     {
       "date": "2025-05-22",
@@ -207824,7 +207824,7 @@
     {
       "date": "2025-05-23",
       "shortwave_mj_m2": 8.25,
-      "tmax_c": 16.3,
+      "tmax_c": 16.2,
       "tmin_c": 12.2,
       "tavg_c": 14.2
     },
@@ -207832,7 +207832,7 @@
       "date": "2025-05-24",
       "shortwave_mj_m2": 7.6,
       "tmax_c": 15.7,
-      "tmin_c": 13.4,
+      "tmin_c": 13.5,
       "tavg_c": 14.6
     },
     {
@@ -207859,7 +207859,7 @@
     {
       "date": "2025-05-28",
       "shortwave_mj_m2": 17.18,
-      "tmax_c": 15.9,
+      "tmax_c": 16.0,
       "tmin_c": 12.7,
       "tavg_c": 14.3
     },
@@ -207874,15 +207874,15 @@
       "date": "2025-05-30",
       "shortwave_mj_m2": 24.61,
       "tmax_c": 17.6,
-      "tmin_c": 13.4,
-      "tavg_c": 15.5
+      "tmin_c": 13.5,
+      "tavg_c": 15.6
     },
     {
       "date": "2025-05-31",
       "shortwave_mj_m2": 22.68,
       "tmax_c": 16.0,
-      "tmin_c": 11.9,
-      "tavg_c": 13.9
+      "tmin_c": 12.0,
+      "tavg_c": 14.0
     },
     {
       "date": "2025-06-01",
@@ -207909,8 +207909,8 @@
       "date": "2025-06-04",
       "shortwave_mj_m2": 9.07,
       "tmax_c": 14.3,
-      "tmin_c": 10.9,
-      "tavg_c": 12.6
+      "tmin_c": 11.0,
+      "tavg_c": 12.7
     },
     {
       "date": "2025-06-05",
@@ -207929,23 +207929,23 @@
     {
       "date": "2025-06-07",
       "shortwave_mj_m2": 24.7,
-      "tmax_c": 13.8,
+      "tmax_c": 13.7,
       "tmin_c": 10.2,
-      "tavg_c": 12.0
+      "tavg_c": 11.9
     },
     {
       "date": "2025-06-08",
       "shortwave_mj_m2": 19.98,
-      "tmax_c": 14.4,
+      "tmax_c": 14.5,
       "tmin_c": 11.2,
       "tavg_c": 12.8
     },
     {
       "date": "2025-06-09",
       "shortwave_mj_m2": 8.79,
-      "tmax_c": 14.9,
-      "tmin_c": 11.8,
-      "tavg_c": 13.4
+      "tmax_c": 15.0,
+      "tmin_c": 11.7,
+      "tavg_c": 13.3
     },
     {
       "date": "2025-06-10",
@@ -207964,21 +207964,21 @@
     {
       "date": "2025-06-12",
       "shortwave_mj_m2": 14.17,
-      "tmax_c": 18.4,
+      "tmax_c": 18.5,
       "tmin_c": 14.0,
       "tavg_c": 16.2
     },
     {
       "date": "2025-06-13",
       "shortwave_mj_m2": 24.52,
-      "tmax_c": 17.4,
+      "tmax_c": 17.5,
       "tmin_c": 12.2,
       "tavg_c": 14.8
     },
     {
       "date": "2025-06-14",
       "shortwave_mj_m2": 26.31,
-      "tmax_c": 16.8,
+      "tmax_c": 16.7,
       "tmin_c": 10.1,
       "tavg_c": 13.4
     },
@@ -207992,9 +207992,9 @@
     {
       "date": "2025-06-16",
       "shortwave_mj_m2": 24.15,
-      "tmax_c": 17.3,
+      "tmax_c": 17.2,
       "tmin_c": 13.5,
-      "tavg_c": 15.4
+      "tavg_c": 15.3
     },
     {
       "date": "2025-06-17",
@@ -208006,9 +208006,9 @@
     {
       "date": "2025-06-18",
       "shortwave_mj_m2": 27.01,
-      "tmax_c": 17.4,
+      "tmax_c": 17.5,
       "tmin_c": 9.6,
-      "tavg_c": 13.5
+      "tavg_c": 13.6
     },
     {
       "date": "2025-06-19",
@@ -208021,13 +208021,13 @@
       "date": "2025-06-20",
       "shortwave_mj_m2": 21.93,
       "tmax_c": 20.1,
-      "tmin_c": 14.8,
-      "tavg_c": 17.5
+      "tmin_c": 14.7,
+      "tavg_c": 17.4
     },
     {
       "date": "2025-06-21",
       "shortwave_mj_m2": 18.05,
-      "tmax_c": 19.3,
+      "tmax_c": 19.2,
       "tmin_c": 15.5,
       "tavg_c": 17.4
     },
@@ -208041,16 +208041,16 @@
     {
       "date": "2025-06-23",
       "shortwave_mj_m2": 14.4,
-      "tmax_c": 16.4,
+      "tmax_c": 16.5,
       "tmin_c": 13.7,
-      "tavg_c": 15.0
+      "tavg_c": 15.1
     },
     {
       "date": "2025-06-24",
       "shortwave_mj_m2": 7.53,
-      "tmax_c": 16.4,
-      "tmin_c": 14.4,
-      "tavg_c": 15.4
+      "tmax_c": 16.5,
+      "tmin_c": 14.5,
+      "tavg_c": 15.5
     },
     {
       "date": "2025-06-25",
@@ -208062,9 +208062,9 @@
     {
       "date": "2025-06-26",
       "shortwave_mj_m2": 13.51,
-      "tmax_c": 15.9,
+      "tmax_c": 16.0,
       "tmin_c": 13.0,
-      "tavg_c": 14.4
+      "tavg_c": 14.5
     },
     {
       "date": "2025-06-27",
@@ -208083,7 +208083,7 @@
     {
       "date": "2025-06-29",
       "shortwave_mj_m2": 13.96,
-      "tmax_c": 18.3,
+      "tmax_c": 18.2,
       "tmin_c": 14.0,
       "tavg_c": 16.1
     },
@@ -208098,7 +208098,7 @@
       "date": "2025-07-01",
       "shortwave_mj_m2": 22.99,
       "tmax_c": 16.6,
-      "tmin_c": 11.8,
+      "tmin_c": 11.7,
       "tavg_c": 14.2
     },
     {
@@ -208112,15 +208112,15 @@
       "date": "2025-07-03",
       "shortwave_mj_m2": 26.4,
       "tmax_c": 17.8,
-      "tmin_c": 11.8,
+      "tmin_c": 11.7,
       "tavg_c": 14.8
     },
     {
       "date": "2025-07-04",
       "shortwave_mj_m2": 12.35,
-      "tmax_c": 17.3,
+      "tmax_c": 17.2,
       "tmin_c": 15.1,
-      "tavg_c": 16.2
+      "tavg_c": 16.1
     },
     {
       "date": "2025-07-05",
@@ -208133,8 +208133,8 @@
       "date": "2025-07-06",
       "shortwave_mj_m2": 14.58,
       "tmax_c": 15.6,
-      "tmin_c": 12.8,
-      "tavg_c": 14.2
+      "tmin_c": 12.7,
+      "tavg_c": 14.1
     },
     {
       "date": "2025-07-07",
@@ -208146,9 +208146,9 @@
     {
       "date": "2025-07-08",
       "shortwave_mj_m2": 24.08,
-      "tmax_c": 18.3,
+      "tmax_c": 18.2,
       "tmin_c": 13.5,
-      "tavg_c": 15.9
+      "tavg_c": 15.8
     },
     {
       "date": "2025-07-09",
@@ -208160,9 +208160,9 @@
     {
       "date": "2025-07-10",
       "shortwave_mj_m2": 26.49,
-      "tmax_c": 21.3,
-      "tmin_c": 10.8,
-      "tavg_c": 16.1
+      "tmax_c": 21.2,
+      "tmin_c": 10.7,
+      "tavg_c": 15.9
     },
     {
       "date": "2025-07-11",
@@ -208182,7 +208182,7 @@
       "date": "2025-07-13",
       "shortwave_mj_m2": 12.28,
       "tmax_c": 22.2,
-      "tmin_c": 14.9,
+      "tmin_c": 15.0,
       "tavg_c": 18.6
     },
     {
@@ -208217,15 +208217,15 @@
       "date": "2025-07-18",
       "shortwave_mj_m2": 21.05,
       "tmax_c": 16.7,
-      "tmin_c": 14.3,
-      "tavg_c": 15.5
+      "tmin_c": 14.2,
+      "tavg_c": 15.4
     },
     {
       "date": "2025-07-19",
       "shortwave_mj_m2": 10.81,
       "tmax_c": 16.5,
-      "tmin_c": 13.3,
-      "tavg_c": 14.9
+      "tmin_c": 13.2,
+      "tavg_c": 14.8
     },
     {
       "date": "2025-07-20",
@@ -208237,9 +208237,9 @@
     {
       "date": "2025-07-21",
       "shortwave_mj_m2": 16.64,
-      "tmax_c": 16.3,
+      "tmax_c": 16.2,
       "tmin_c": 14.1,
-      "tavg_c": 15.2
+      "tavg_c": 15.1
     },
     {
       "date": "2025-07-22",
@@ -208258,9 +208258,9 @@
     {
       "date": "2025-07-24",
       "shortwave_mj_m2": 21.33,
-      "tmax_c": 19.4,
-      "tmin_c": 9.9,
-      "tavg_c": 14.6
+      "tmax_c": 19.5,
+      "tmin_c": 10.0,
+      "tavg_c": 14.8
     },
     {
       "date": "2025-07-25",
@@ -208279,16 +208279,16 @@
     {
       "date": "2025-07-27",
       "shortwave_mj_m2": 18.81,
-      "tmax_c": 17.3,
-      "tmin_c": 13.9,
+      "tmax_c": 17.2,
+      "tmin_c": 14.0,
       "tavg_c": 15.6
     },
     {
       "date": "2025-07-28",
       "shortwave_mj_m2": 11.89,
-      "tmax_c": 17.3,
-      "tmin_c": 14.8,
-      "tavg_c": 16.1
+      "tmax_c": 17.2,
+      "tmin_c": 14.7,
+      "tavg_c": 15.9
     },
     {
       "date": "2025-07-29",
@@ -208301,8 +208301,8 @@
       "date": "2025-07-30",
       "shortwave_mj_m2": 7.14,
       "tmax_c": 17.6,
-      "tmin_c": 15.8,
-      "tavg_c": 16.7
+      "tmin_c": 15.7,
+      "tavg_c": 16.6
     },
     {
       "date": "2025-07-31",
@@ -208314,37 +208314,37 @@
     {
       "date": "2025-08-01",
       "shortwave_mj_m2": 15.92,
-      "tmax_c": 16.8,
-      "tmin_c": 13.9,
-      "tavg_c": 15.4
+      "tmax_c": 16.7,
+      "tmin_c": 14.0,
+      "tavg_c": 15.3
     },
     {
       "date": "2025-08-02",
       "shortwave_mj_m2": 9.74,
       "tmax_c": 17.7,
-      "tmin_c": 12.4,
+      "tmin_c": 12.5,
       "tavg_c": 15.1
     },
     {
       "date": "2025-08-03",
       "shortwave_mj_m2": 16.2,
-      "tmax_c": 18.3,
+      "tmax_c": 18.2,
       "tmin_c": 15.7,
-      "tavg_c": 17.0
+      "tavg_c": 16.9
     },
     {
       "date": "2025-08-04",
       "shortwave_mj_m2": 23.18,
       "tmax_c": 18.2,
-      "tmin_c": 14.8,
-      "tavg_c": 16.5
+      "tmin_c": 14.7,
+      "tavg_c": 16.4
     },
     {
       "date": "2025-08-05",
       "shortwave_mj_m2": 20.79,
-      "tmax_c": 17.3,
-      "tmin_c": 14.3,
-      "tavg_c": 15.8
+      "tmax_c": 17.2,
+      "tmin_c": 14.2,
+      "tavg_c": 15.7
     },
     {
       "date": "2025-08-06",
@@ -208363,8 +208363,8 @@
     {
       "date": "2025-08-08",
       "shortwave_mj_m2": 22.31,
-      "tmax_c": 18.3,
-      "tmin_c": 14.9,
+      "tmax_c": 18.2,
+      "tmin_c": 15.0,
       "tavg_c": 16.6
     },
     {
@@ -208405,9 +208405,9 @@
     {
       "date": "2025-08-14",
       "shortwave_mj_m2": 19.44,
-      "tmax_c": 20.3,
+      "tmax_c": 20.2,
       "tmin_c": 16.6,
-      "tavg_c": 18.5
+      "tavg_c": 18.4
     },
     {
       "date": "2025-08-15",
@@ -208433,58 +208433,58 @@
     {
       "date": "2025-08-18",
       "shortwave_mj_m2": 9.32,
-      "tmax_c": 19.8,
+      "tmax_c": 19.7,
       "tmin_c": 17.2,
-      "tavg_c": 18.5
+      "tavg_c": 18.4
     },
     {
       "date": "2025-08-19",
       "shortwave_mj_m2": 14.22,
-      "tmax_c": 20.9,
-      "tmin_c": 12.8,
+      "tmax_c": 21.0,
+      "tmin_c": 12.7,
       "tavg_c": 16.9
     },
     {
       "date": "2025-08-20",
       "shortwave_mj_m2": 15.1,
-      "tmax_c": 18.9,
+      "tmax_c": 19.0,
       "tmin_c": 13.5,
       "tavg_c": 16.2
     },
     {
       "date": "2025-08-21",
       "shortwave_mj_m2": 15.75,
-      "tmax_c": 19.4,
+      "tmax_c": 19.5,
       "tmin_c": 15.6,
-      "tavg_c": 17.5
+      "tavg_c": 17.6
     },
     {
       "date": "2025-08-22",
       "shortwave_mj_m2": 11.87,
       "tmax_c": 20.5,
-      "tmin_c": 15.8,
+      "tmin_c": 15.7,
       "tavg_c": 18.1
     },
     {
       "date": "2025-08-23",
       "shortwave_mj_m2": 19.19,
-      "tmax_c": 19.8,
-      "tmin_c": 16.8,
-      "tavg_c": 18.3
+      "tmax_c": 19.7,
+      "tmin_c": 16.7,
+      "tavg_c": 18.2
     },
     {
       "date": "2025-08-24",
       "shortwave_mj_m2": 18.19,
-      "tmax_c": 20.9,
-      "tmin_c": 16.8,
+      "tmax_c": 21.0,
+      "tmin_c": 16.7,
       "tavg_c": 18.9
     },
     {
       "date": "2025-08-25",
       "shortwave_mj_m2": 12.51,
       "tmax_c": 20.0,
-      "tmin_c": 15.9,
-      "tavg_c": 17.9
+      "tmin_c": 16.0,
+      "tavg_c": 18.0
     },
     {
       "date": "2025-08-26",
@@ -208510,9 +208510,9 @@
     {
       "date": "2025-08-29",
       "shortwave_mj_m2": 16.46,
-      "tmax_c": 17.3,
+      "tmax_c": 17.2,
       "tmin_c": 14.2,
-      "tavg_c": 15.8
+      "tavg_c": 15.7
     },
     {
       "date": "2025-08-30",
@@ -208548,8 +208548,8 @@
       "date": "2025-09-05",
       "shortwave_mj_m2": 9.24,
       "tmax_c": 16.4,
-      "tmin_c": 12.9,
-      "tavg_c": 14.6
+      "tmin_c": 13.0,
+      "tavg_c": 14.7
     },
     {
       "date": "2025-09-06",
@@ -208568,16 +208568,16 @@
     {
       "date": "2025-09-08",
       "shortwave_mj_m2": 15.65,
-      "tmax_c": 16.4,
+      "tmax_c": 16.5,
       "tmin_c": 11.1,
       "tavg_c": 13.8
     },
     {
       "date": "2025-09-09",
       "shortwave_mj_m2": 15.09,
-      "tmax_c": 17.3,
+      "tmax_c": 17.2,
       "tmin_c": 13.4,
-      "tavg_c": 15.4
+      "tavg_c": 15.3
     },
     {
       "date": "2025-09-10",
@@ -208589,15 +208589,15 @@
     {
       "date": "2025-09-11",
       "shortwave_mj_m2": 13.85,
-      "tmax_c": 14.4,
+      "tmax_c": 14.5,
       "tmin_c": 11.0,
-      "tavg_c": 12.7
+      "tavg_c": 12.8
     },
     {
       "date": "2025-09-12",
       "shortwave_mj_m2": 7.11,
       "tmax_c": 14.2,
-      "tmin_c": 9.4,
+      "tmin_c": 9.5,
       "tavg_c": 11.8
     },
     {
@@ -208611,7 +208611,7 @@
       "date": "2025-09-14",
       "shortwave_mj_m2": 11.08,
       "tmax_c": 17.2,
-      "tmin_c": 10.9,
+      "tmin_c": 11.0,
       "tavg_c": 14.1
     },
     {
@@ -208624,35 +208624,35 @@
     {
       "date": "2025-09-16",
       "shortwave_mj_m2": 5.39,
-      "tmax_c": 16.4,
-      "tmin_c": 12.4,
-      "tavg_c": 14.4
+      "tmax_c": 16.5,
+      "tmin_c": 12.5,
+      "tavg_c": 14.5
     },
     {
       "date": "2025-09-17",
       "shortwave_mj_m2": 12.39,
       "tmax_c": 16.5,
-      "tmin_c": 12.9,
-      "tavg_c": 14.7
+      "tmin_c": 13.0,
+      "tavg_c": 14.8
     },
     {
       "date": "2025-09-18",
       "shortwave_mj_m2": 4.16,
       "tmax_c": 17.1,
-      "tmin_c": 13.4,
-      "tavg_c": 15.2
+      "tmin_c": 13.5,
+      "tavg_c": 15.3
     },
     {
       "date": "2025-09-19",
       "shortwave_mj_m2": 7.54,
       "tmax_c": 15.2,
-      "tmin_c": 9.4,
+      "tmin_c": 9.5,
       "tavg_c": 12.3
     },
     {
       "date": "2025-09-20",
       "shortwave_mj_m2": 9.98,
-      "tmax_c": 14.4,
+      "tmax_c": 14.5,
       "tmin_c": 8.7,
       "tavg_c": 11.6
     },
@@ -208674,15 +208674,15 @@
       "date": "2025-09-23",
       "shortwave_mj_m2": 13.77,
       "tmax_c": 15.7,
-      "tmin_c": 4.4,
+      "tmin_c": 4.5,
       "tavg_c": 10.1
     },
     {
       "date": "2025-09-24",
       "shortwave_mj_m2": 12.21,
       "tmax_c": 16.0,
-      "tmin_c": 11.8,
-      "tavg_c": 13.9
+      "tmin_c": 11.7,
+      "tavg_c": 13.8
     },
     {
       "date": "2025-09-25",
@@ -208695,43 +208695,43 @@
       "date": "2025-09-26",
       "shortwave_mj_m2": 6.63,
       "tmax_c": 15.2,
-      "tmin_c": 13.3,
+      "tmin_c": 13.2,
       "tavg_c": 14.2
     },
     {
       "date": "2025-09-27",
       "shortwave_mj_m2": 13.36,
-      "tmax_c": 14.9,
+      "tmax_c": 15.0,
       "tmin_c": 10.1,
-      "tavg_c": 12.5
+      "tavg_c": 12.6
     },
     {
       "date": "2025-09-28",
       "shortwave_mj_m2": 12.77,
       "tmax_c": 15.6,
-      "tmin_c": 9.4,
-      "tavg_c": 12.5
+      "tmin_c": 9.5,
+      "tavg_c": 12.6
     },
     {
       "date": "2025-09-29",
       "shortwave_mj_m2": 9.64,
-      "tmax_c": 16.9,
+      "tmax_c": 17.0,
       "tmin_c": 9.6,
-      "tavg_c": 13.2
+      "tavg_c": 13.3
     },
     {
       "date": "2025-09-30",
       "shortwave_mj_m2": 2.31,
-      "tmax_c": 15.8,
-      "tmin_c": 14.4,
+      "tmax_c": 15.7,
+      "tmin_c": 14.5,
       "tavg_c": 15.1
     },
     {
       "date": "2025-10-01",
       "shortwave_mj_m2": 6.54,
       "tmax_c": 15.6,
-      "tmin_c": 14.8,
-      "tavg_c": 15.2
+      "tmin_c": 14.7,
+      "tavg_c": 15.1
     },
     {
       "date": "2025-10-02",
@@ -208743,9 +208743,9 @@
     {
       "date": "2025-10-03",
       "shortwave_mj_m2": 3.87,
-      "tmax_c": 17.4,
+      "tmax_c": 17.5,
       "tmin_c": 8.6,
-      "tavg_c": 13.0
+      "tavg_c": 13.1
     },
     {
       "date": "2025-10-04",
@@ -208772,15 +208772,15 @@
       "date": "2025-10-07",
       "shortwave_mj_m2": 3.9,
       "tmax_c": 14.6,
-      "tmin_c": 10.9,
+      "tmin_c": 11.0,
       "tavg_c": 12.8
     },
     {
       "date": "2025-10-08",
       "shortwave_mj_m2": 7.91,
-      "tmax_c": 12.8,
+      "tmax_c": 12.7,
       "tmin_c": 10.6,
-      "tavg_c": 11.7
+      "tavg_c": 11.6
     },
     {
       "date": "2025-10-09",
@@ -208792,9 +208792,9 @@
     {
       "date": "2025-10-10",
       "shortwave_mj_m2": 7.2,
-      "tmax_c": 12.8,
+      "tmax_c": 12.7,
       "tmin_c": 10.2,
-      "tavg_c": 11.5
+      "tavg_c": 11.4
     },
     {
       "date": "2025-10-11",
@@ -208827,9 +208827,9 @@
     {
       "date": "2025-10-15",
       "shortwave_mj_m2": 6.81,
-      "tmax_c": 15.8,
+      "tmax_c": 15.7,
       "tmin_c": 12.0,
-      "tavg_c": 13.9
+      "tavg_c": 13.8
     },
     {
       "date": "2025-10-16",
@@ -208842,8 +208842,8 @@
       "date": "2025-10-17",
       "shortwave_mj_m2": 6.45,
       "tmax_c": 15.6,
-      "tmin_c": 12.9,
-      "tavg_c": 14.2
+      "tmin_c": 13.0,
+      "tavg_c": 14.3
     },
     {
       "date": "2025-10-18",
@@ -208855,28 +208855,28 @@
     {
       "date": "2025-10-19",
       "shortwave_mj_m2": 6.8,
-      "tmax_c": 15.3,
+      "tmax_c": 15.2,
       "tmin_c": 12.7,
-      "tavg_c": 14.0
+      "tavg_c": 13.9
     },
     {
       "date": "2025-10-20",
       "shortwave_mj_m2": 8.28,
       "tmax_c": 13.7,
-      "tmin_c": 11.9,
+      "tmin_c": 12.0,
       "tavg_c": 12.8
     },
     {
       "date": "2025-10-21",
       "shortwave_mj_m2": 8.19,
-      "tmax_c": 13.8,
+      "tmax_c": 13.7,
       "tmin_c": 10.6,
-      "tavg_c": 12.2
+      "tavg_c": 12.1
     },
     {
       "date": "2025-10-22",
       "shortwave_mj_m2": 1.48,
-      "tmax_c": 11.4,
+      "tmax_c": 11.5,
       "tmin_c": 6.9,
       "tavg_c": 9.2
     },
@@ -208904,21 +208904,21 @@
     {
       "date": "2025-10-26",
       "shortwave_mj_m2": 1.77,
-      "tmax_c": 12.8,
+      "tmax_c": 12.7,
       "tmin_c": 10.0,
-      "tavg_c": 11.4
+      "tavg_c": 11.3
     },
     {
       "date": "2025-10-27",
       "shortwave_mj_m2": 4.94,
       "tmax_c": 13.1,
-      "tmin_c": 11.9,
-      "tavg_c": 12.5
+      "tmin_c": 12.0,
+      "tavg_c": 12.6
     },
     {
       "date": "2025-10-28",
       "shortwave_mj_m2": 6.07,
-      "tmax_c": 14.3,
+      "tmax_c": 14.2,
       "tmin_c": 10.2,
       "tavg_c": 12.2
     },
@@ -208940,15 +208940,15 @@
       "date": "2025-10-31",
       "shortwave_mj_m2": 6.66,
       "tmax_c": 13.7,
-      "tmin_c": 9.3,
-      "tavg_c": 11.5
+      "tmin_c": 9.2,
+      "tavg_c": 11.4
     },
     {
       "date": "2025-11-01",
       "shortwave_mj_m2": 5.9,
       "tmax_c": 11.5,
-      "tmin_c": 7.8,
-      "tavg_c": 9.7
+      "tmin_c": 7.7,
+      "tavg_c": 9.6
     },
     {
       "date": "2025-11-02",
@@ -208975,14 +208975,14 @@
       "date": "2025-11-05",
       "shortwave_mj_m2": 3.39,
       "tmax_c": 13.6,
-      "tmin_c": 11.4,
-      "tavg_c": 12.5
+      "tmin_c": 11.5,
+      "tavg_c": 12.6
     },
     {
       "date": "2025-11-06",
       "shortwave_mj_m2": 1.83,
-      "tmax_c": 13.4,
-      "tmin_c": 10.8,
+      "tmax_c": 13.5,
+      "tmin_c": 10.7,
       "tavg_c": 12.1
     },
     {
@@ -209003,15 +209003,15 @@
       "date": "2025-11-09",
       "shortwave_mj_m2": 5.12,
       "tmax_c": 14.1,
-      "tmin_c": 8.9,
-      "tavg_c": 11.5
+      "tmin_c": 9.0,
+      "tavg_c": 11.6
     },
     {
       "date": "2025-11-10",
       "shortwave_mj_m2": 4.4,
-      "tmax_c": 11.8,
-      "tmin_c": 6.8,
-      "tavg_c": 9.3
+      "tmax_c": 11.7,
+      "tmin_c": 6.7,
+      "tavg_c": 9.2
     },
     {
       "date": "2025-11-11",
@@ -209023,37 +209023,37 @@
     {
       "date": "2025-11-12",
       "shortwave_mj_m2": 1.94,
-      "tmax_c": 12.4,
+      "tmax_c": 12.5,
       "tmin_c": 8.5,
-      "tavg_c": 10.4
+      "tavg_c": 10.5
     },
     {
       "date": "2025-11-13",
       "shortwave_mj_m2": 4.8,
       "tmax_c": 14.6,
-      "tmin_c": 9.4,
-      "tavg_c": 12.0
+      "tmin_c": 9.5,
+      "tavg_c": 12.1
     },
     {
       "date": "2025-11-14",
       "shortwave_mj_m2": 1.32,
-      "tmax_c": 13.3,
+      "tmax_c": 13.2,
       "tmin_c": 9.0,
-      "tavg_c": 11.2
+      "tavg_c": 11.1
     },
     {
       "date": "2025-11-15",
       "shortwave_mj_m2": 4.1,
-      "tmax_c": 14.8,
-      "tmin_c": 8.9,
-      "tavg_c": 11.9
+      "tmax_c": 14.7,
+      "tmin_c": 9.0,
+      "tavg_c": 11.8
     },
     {
       "date": "2025-11-16",
       "shortwave_mj_m2": 2.69,
-      "tmax_c": 12.4,
+      "tmax_c": 12.5,
       "tmin_c": 7.0,
-      "tavg_c": 9.7
+      "tavg_c": 9.8
     },
     {
       "date": "2025-11-17",
@@ -209065,9 +209065,9 @@
     {
       "date": "2025-11-18",
       "shortwave_mj_m2": 3.22,
-      "tmax_c": 10.9,
-      "tmin_c": 2.4,
-      "tavg_c": 6.7
+      "tmax_c": 11.0,
+      "tmin_c": 2.5,
+      "tavg_c": 6.8
     },
     {
       "date": "2025-11-19",
@@ -209079,16 +209079,16 @@
     {
       "date": "2025-11-20",
       "shortwave_mj_m2": 3.96,
-      "tmax_c": 7.4,
-      "tmin_c": 0.9,
+      "tmax_c": 7.5,
+      "tmin_c": 1.0,
       "tavg_c": 4.2
     },
     {
       "date": "2025-11-21",
       "shortwave_mj_m2": 1.03,
-      "tmax_c": 11.4,
+      "tmax_c": 11.5,
       "tmin_c": 0.0,
-      "tavg_c": 5.7
+      "tavg_c": 5.8
     },
     {
       "date": "2025-11-22",
@@ -209101,15 +209101,15 @@
       "date": "2025-11-23",
       "shortwave_mj_m2": 3.9,
       "tmax_c": 11.1,
-      "tmin_c": 8.3,
-      "tavg_c": 9.7
+      "tmin_c": 8.2,
+      "tavg_c": 9.6
     },
     {
       "date": "2025-11-24",
       "shortwave_mj_m2": 3.92,
       "tmax_c": 11.1,
-      "tmin_c": 8.3,
-      "tavg_c": 9.7
+      "tmin_c": 8.2,
+      "tavg_c": 9.6
     },
     {
       "date": "2025-11-25",
@@ -211532,10 +211532,7 @@
     },
     {
       "date": "2026-11-09",
-      "shortwave_mj_m2": 3.62,
-      "tmax_c": 13.4,
-      "tmin_c": 10.9,
-      "tavg_c": 12.2
+      "shortwave_mj_m2": 3.62
     },
     {
       "date": "2026-11-10",
@@ -211560,6 +211557,132 @@
     {
       "date": "2026-11-15",
       "shortwave_mj_m2": 3.87
+    },
+    {
+      "date": "2026-11-16",
+      "shortwave_mj_m2": 1.53
+    },
+    {
+      "date": "2026-11-17",
+      "shortwave_mj_m2": 4.1
+    },
+    {
+      "date": "2026-11-18",
+      "shortwave_mj_m2": 4.42,
+      "tmax_c": 12.1,
+      "tmin_c": 8.9,
+      "tavg_c": 10.5
+    },
+    {
+      "date": "2026-11-19",
+      "shortwave_mj_m2": 3.46,
+      "tmax_c": 11.4,
+      "tmin_c": 6.5,
+      "tavg_c": 8.9
+    },
+    {
+      "date": "2026-11-20",
+      "shortwave_mj_m2": 4.33,
+      "tmax_c": 11.6,
+      "tmin_c": 5.8,
+      "tavg_c": 8.7
+    },
+    {
+      "date": "2026-11-21",
+      "shortwave_mj_m2": 3.5,
+      "tmax_c": 13.7,
+      "tmin_c": 11.0,
+      "tavg_c": 12.3
+    },
+    {
+      "date": "2026-11-22",
+      "shortwave_mj_m2": 2.12,
+      "tmax_c": 12.6,
+      "tmin_c": 6.4,
+      "tavg_c": 9.5
+    },
+    {
+      "date": "2026-11-23",
+      "shortwave_mj_m2": 1.42,
+      "tmax_c": 12.9,
+      "tmin_c": 8.9,
+      "tavg_c": 10.9
+    },
+    {
+      "date": "2026-11-24",
+      "shortwave_mj_m2": 2.96,
+      "tmax_c": 11.0,
+      "tmin_c": 5.9,
+      "tavg_c": 8.4
+    },
+    {
+      "date": "2026-11-25",
+      "shortwave_mj_m2": 4.28,
+      "tmax_c": 10.8,
+      "tmin_c": 3.8,
+      "tavg_c": 7.3
+    },
+    {
+      "date": "2026-11-26",
+      "shortwave_mj_m2": 0.44,
+      "tmax_c": 12.3,
+      "tmin_c": 9.0,
+      "tavg_c": 10.7
+    },
+    {
+      "date": "2026-11-27",
+      "shortwave_mj_m2": 4.22,
+      "tmax_c": 9.4,
+      "tmin_c": 5.7,
+      "tavg_c": 7.6
+    },
+    {
+      "date": "2026-11-28",
+      "shortwave_mj_m2": 3.35,
+      "tmax_c": 11.0,
+      "tmin_c": 7.3,
+      "tavg_c": 9.2
+    },
+    {
+      "date": "2026-11-29",
+      "shortwave_mj_m2": 3.18,
+      "tmax_c": 12.8,
+      "tmin_c": 9.0,
+      "tavg_c": 10.9
+    },
+    {
+      "date": "2026-11-30",
+      "shortwave_mj_m2": 0.92,
+      "tmax_c": 13.5,
+      "tmin_c": 12.4,
+      "tavg_c": 12.9
+    },
+    {
+      "date": "2026-12-01",
+      "shortwave_mj_m2": 0.48,
+      "tmax_c": 14.3,
+      "tmin_c": 8.8,
+      "tavg_c": 11.6
+    },
+    {
+      "date": "2026-12-02",
+      "shortwave_mj_m2": 3.97
+    },
+    {
+      "date": "2026-12-03",
+      "shortwave_mj_m2": 3.61
+    },
+    {
+      "date": "2026-12-04",
+      "shortwave_mj_m2": 2.08
+    },
+    {
+      "date": "2026-12-05",
+      "shortwave_mj_m2": 1.62
+    },
+    {
+      "date": "2026-12-06",
+      "shortwave_mj_m2": 0.96
     }
   ]
 }

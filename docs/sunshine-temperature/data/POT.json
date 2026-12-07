@@ -5,10 +5,10 @@
   "lon": 13.0639,
   "source": "Deutscher Wetterdienst (DWD) Climate Data Centre \u2014 daily global radiation FG_STRAHL, station 03987 Potsdam (real pyranometer measurements from 1947)",
   "source_type": "dwd",
-  "generated_at": "2026-11-16T12:20:27+00:00",
-  "updated": "2026-11-16",
+  "generated_at": "2026-12-07T14:31:36+00:00",
+  "updated": "2026-12-07",
   "start_date": "1940-01-01",
-  "end_date": "2026-11-15",
+  "end_date": "2026-12-06",
   "temperature_station": {
     "id": "GM000003342",
     "name": "POTSDAM",
@@ -201580,119 +201580,206 @@
     },
     {
       "date": "2026-10-01",
-      "shortwave_mj_m2": 12.06
+      "shortwave_mj_m2": 12.06,
+      "tmax_c": 24.7,
+      "tmin_c": 11.8,
+      "tavg_c": 18.2
     },
     {
       "date": "2026-10-02",
-      "shortwave_mj_m2": 2.99
+      "shortwave_mj_m2": 2.99,
+      "tmax_c": 17.5,
+      "tmin_c": 12.0,
+      "tavg_c": 14.8
     },
     {
       "date": "2026-10-03",
-      "shortwave_mj_m2": 8.93
+      "shortwave_mj_m2": 8.93,
+      "tmax_c": 19.6,
+      "tmin_c": 12.7,
+      "tavg_c": 16.1
     },
     {
       "date": "2026-10-04",
-      "shortwave_mj_m2": 11.27
+      "shortwave_mj_m2": 11.27,
+      "tmax_c": 19.9,
+      "tmin_c": 11.0,
+      "tavg_c": 15.4
     },
     {
       "date": "2026-10-05",
-      "shortwave_mj_m2": 12.75
+      "shortwave_mj_m2": 12.75,
+      "tmax_c": 21.5,
+      "tmin_c": 8.4,
+      "tavg_c": 14.9
     },
     {
       "date": "2026-10-06",
-      "shortwave_mj_m2": 9.17
+      "shortwave_mj_m2": 9.17,
+      "tmax_c": 21.2,
+      "tmin_c": 9.7,
+      "tavg_c": 15.4
     },
     {
       "date": "2026-10-07",
-      "shortwave_mj_m2": 11.79
+      "shortwave_mj_m2": 11.79,
+      "tmax_c": 22.3,
+      "tmin_c": 10.2,
+      "tavg_c": 16.2
     },
     {
       "date": "2026-10-08",
-      "shortwave_mj_m2": 2.91
+      "shortwave_mj_m2": 2.91,
+      "tmax_c": 18.1,
+      "tmin_c": 8.3,
+      "tavg_c": 13.2
     },
     {
       "date": "2026-10-09",
-      "shortwave_mj_m2": 4.87
+      "shortwave_mj_m2": 4.87,
+      "tmax_c": 13.8,
+      "tmin_c": 8.1,
+      "tavg_c": 10.9
     },
     {
       "date": "2026-10-10",
-      "shortwave_mj_m2": 9.56
+      "shortwave_mj_m2": 9.56,
+      "tmax_c": 17.1,
+      "tmin_c": 9.4,
+      "tavg_c": 13.2
     },
     {
       "date": "2026-10-11",
-      "shortwave_mj_m2": 3.98
+      "shortwave_mj_m2": 3.98,
+      "tmax_c": 12.3,
+      "tmin_c": 7.8,
+      "tavg_c": 10.1
     },
     {
       "date": "2026-10-12",
-      "shortwave_mj_m2": 11.93
+      "shortwave_mj_m2": 11.93,
+      "tmax_c": 13.6,
+      "tmin_c": 5.3,
+      "tavg_c": 9.4
     },
     {
       "date": "2026-10-13",
-      "shortwave_mj_m2": 10.02
+      "shortwave_mj_m2": 10.02,
+      "tmax_c": 16.4,
+      "tmin_c": 3.3,
+      "tavg_c": 9.8
     },
     {
       "date": "2026-10-15",
-      "shortwave_mj_m2": 7.47
+      "shortwave_mj_m2": 7.47,
+      "tmax_c": 17.3,
+      "tmin_c": 6.3,
+      "tavg_c": 11.8
     },
     {
       "date": "2026-10-16",
-      "shortwave_mj_m2": 8.85
+      "shortwave_mj_m2": 8.85,
+      "tmax_c": 19.8,
+      "tmin_c": 6.4,
+      "tavg_c": 13.1
     },
     {
       "date": "2026-10-17",
-      "shortwave_mj_m2": 1.31
+      "shortwave_mj_m2": 1.31,
+      "tmax_c": 12.3,
+      "tmin_c": 9.9,
+      "tavg_c": 11.1
     },
     {
       "date": "2026-10-18",
-      "shortwave_mj_m2": 3.53
+      "shortwave_mj_m2": 3.53,
+      "tmax_c": 13.7,
+      "tmin_c": 9.1,
+      "tavg_c": 11.4
     },
     {
       "date": "2026-10-19",
-      "shortwave_mj_m2": 10.18
+      "shortwave_mj_m2": 10.18,
+      "tmax_c": 12.1,
+      "tmin_c": 2.3,
+      "tavg_c": 7.2
     },
     {
       "date": "2026-10-20",
-      "shortwave_mj_m2": 2.35
+      "shortwave_mj_m2": 2.35,
+      "tmax_c": 9.5,
+      "tmin_c": 2.1,
+      "tavg_c": 5.8
     },
     {
       "date": "2026-10-21",
-      "shortwave_mj_m2": 3.31
+      "shortwave_mj_m2": 3.31,
+      "tmax_c": 13.5,
+      "tmin_c": 7.8,
+      "tavg_c": 10.7
     },
     {
       "date": "2026-10-22",
-      "shortwave_mj_m2": 8.75
+      "shortwave_mj_m2": 8.75,
+      "tmax_c": 13.1,
+      "tmin_c": 7.8,
+      "tavg_c": 10.4
     },
     {
       "date": "2026-10-23",
-      "shortwave_mj_m2": 3.82
+      "shortwave_mj_m2": 3.82,
+      "tmax_c": 12.4,
+      "tmin_c": 5.3,
+      "tavg_c": 8.8
     },
     {
       "date": "2026-10-24",
-      "shortwave_mj_m2": 3.04
+      "shortwave_mj_m2": 3.04,
+      "tmax_c": 11.7,
+      "tmin_c": 6.6,
+      "tavg_c": 9.1
     },
     {
       "date": "2026-10-25",
-      "shortwave_mj_m2": 4.12
+      "shortwave_mj_m2": 4.12,
+      "tmax_c": 12.6,
+      "tmin_c": 6.7,
+      "tavg_c": 9.7
     },
     {
       "date": "2026-10-26",
-      "shortwave_mj_m2": 7.06
+      "shortwave_mj_m2": 7.06,
+      "tmax_c": 12.8,
+      "tmin_c": 5.8,
+      "tavg_c": 9.3
     },
     {
       "date": "2026-10-27",
-      "shortwave_mj_m2": 6.52
+      "shortwave_mj_m2": 6.52,
+      "tmax_c": 15.9,
+      "tmin_c": 6.1,
+      "tavg_c": 11.0
     },
     {
       "date": "2026-10-28",
-      "shortwave_mj_m2": 1.78
+      "shortwave_mj_m2": 1.78,
+      "tmax_c": 12.0,
+      "tmin_c": 6.0,
+      "tavg_c": 9.0
     },
     {
       "date": "2026-10-29",
-      "shortwave_mj_m2": 5.03
+      "shortwave_mj_m2": 5.03,
+      "tmax_c": 11.9,
+      "tmin_c": 4.3,
+      "tavg_c": 8.1
     },
     {
       "date": "2026-10-30",
-      "shortwave_mj_m2": 2.41
+      "shortwave_mj_m2": 2.41,
+      "tmax_c": 7.7,
+      "tmin_c": 5.3,
+      "tavg_c": 6.5
     }
   ]
 }

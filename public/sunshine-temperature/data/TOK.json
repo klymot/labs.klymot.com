@@ -5,10 +5,10 @@
   "lon": 139.767,
   "source": "Open-Meteo Historical Weather API (placeholder \u2014 gridded model/reanalysis data; real pyranometer records not freely accessible without registration for this station)",
   "source_type": "open_meteo",
-  "generated_at": "2026-11-16T12:20:27+00:00",
-  "updated": "2026-11-16",
+  "generated_at": "2026-12-07T14:31:36+00:00",
+  "updated": "2026-12-07",
   "start_date": "1940-01-01",
-  "end_date": "2026-11-15",
+  "end_date": "2026-12-06",
   "temperature_station": {
     "id": "JA000047662",
     "name": "TOKYO",
@@ -191814,6 +191814,90 @@
     {
       "date": "2026-11-15",
       "shortwave_mj_m2": 3.99
+    },
+    {
+      "date": "2026-11-16",
+      "shortwave_mj_m2": 12.21
+    },
+    {
+      "date": "2026-11-17",
+      "shortwave_mj_m2": 2.98
+    },
+    {
+      "date": "2026-11-18",
+      "shortwave_mj_m2": 12.07
+    },
+    {
+      "date": "2026-11-19",
+      "shortwave_mj_m2": 12.67
+    },
+    {
+      "date": "2026-11-20",
+      "shortwave_mj_m2": 12.7
+    },
+    {
+      "date": "2026-11-21",
+      "shortwave_mj_m2": 12.89
+    },
+    {
+      "date": "2026-11-22",
+      "shortwave_mj_m2": 12.69
+    },
+    {
+      "date": "2026-11-23",
+      "shortwave_mj_m2": 11.75
+    },
+    {
+      "date": "2026-11-24",
+      "shortwave_mj_m2": 7.6
+    },
+    {
+      "date": "2026-11-25",
+      "shortwave_mj_m2": 12.57
+    },
+    {
+      "date": "2026-11-26",
+      "shortwave_mj_m2": 11.54
+    },
+    {
+      "date": "2026-11-27",
+      "shortwave_mj_m2": 11.51
+    },
+    {
+      "date": "2026-11-28",
+      "shortwave_mj_m2": 4.63
+    },
+    {
+      "date": "2026-11-29",
+      "shortwave_mj_m2": 11.64
+    },
+    {
+      "date": "2026-11-30",
+      "shortwave_mj_m2": 11.67
+    },
+    {
+      "date": "2026-12-01",
+      "shortwave_mj_m2": 11.83
+    },
+    {
+      "date": "2026-12-02",
+      "shortwave_mj_m2": 7.53
+    },
+    {
+      "date": "2026-12-03",
+      "shortwave_mj_m2": 6.62
+    },
+    {
+      "date": "2026-12-04",
+      "shortwave_mj_m2": 10.69
+    },
+    {
+      "date": "2026-12-05",
+      "shortwave_mj_m2": 11.24
+    },
+    {
+      "date": "2026-12-06",
+      "shortwave_mj_m2": 4.62
     }
   ]
 }
